@@ -1,4 +1,4 @@
-# Hybrid Model for Cryptocurrency Volatility Prediction using Social Media Sentiment Analysis 🚀
+# CryptoFusion – Unified Prediction via Sentiment and Market Trends 🚀
 
 This project is designed to forecast cryptocurrency market volatility by integrating historical market data with real-time sentiment extracted from social media platforms such as Reddit. It leverages NLP techniques for sentiment analysis and machine learning models for volatility prediction. The system is built using Python and served via a Flask-based web interface.
 
